@@ -1,0 +1,50 @@
+{
+  "name": "maya-desktop",
+  "version": "0.8.7-beta.2",
+  "private": true,
+  "license": "MIT",
+  "author": "Koushik Pulluri",
+  "repository": "github:koushikpulluri/MAYA-AI-Companion",
+  "description": "Voice-first Windows companion with local memory, vision and desktop tools",
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "package:beta": "npm run verify:phase8 && node tools/package.cjs && powershell.exe -NoProfile -File tools/beta.ps1",
+    "package:win": "npm run build && node tools/package.cjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build && tsc -p tsconfig.desktop.json && vite build --config vite.probe.ts",
+    "test": "node --test tests/foundation.test.mjs tests/desktop.test.cjs tests/profiles.test.cjs tests/audio.test.mjs tests/live.test.mjs tests/router.test.mjs tests/wake.test.mjs tests/avatar.test.mjs tests/memory.test.cjs tests/conversation.test.cjs tests/automation.test.cjs tests/planner.test.cjs",
+    "audit:privacy": "node tools/privacy-audit.cjs",
+    "verify:phase8": "npm run verify:core && npm run audit:privacy && node --test --test-concurrency=1 tests/encryption.test.mjs tests/window.test.mjs",
+    "test:renderer": "node tests/planner-fixture.cjs && node tests/screen-fixture.cjs && node tests/planner-fixture.cjs --performance",
+    "verify:phase6": "npm run verify:phase5",
+    "verify:phase5": "npm run verify:phase4",
+    "verify:phase4": "npm run verify:phase3",
+    "verify:phase3": "npm run verify:phase2",
+    "verify:phase2": "npm run verify:core && node --test --test-concurrency=1 tests/encryption.test.mjs tests/window.test.mjs",
+    "verify": "npm run verify:core && npm run test:window",
+    "start": "electron .",
+    "test:window": "node --test tests/window.test.mjs",
+    "verify:core": "npm ls --depth=0 && npm run build && npm test",
+    "test:encryption": "node --test tests/encryption.test.mjs"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "3.4.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.180.0",
+    "electron": "41.2.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.8"
+  },
+  "main": "dist/desktop/main.cjs"
+}

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "MAYA Desktop Companion",
+  "description": "Click to connect this Chrome profile to your running MAYA desktop session.",
+  "version": "6.13.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4w+I8isWSdAITzki+Mao3m9BGRwm4+K4C8RKsBB0/4JET372swXPFl4BS0S8wB1t60ssyNTn8k454WLotULFB2exbfp4CgpICHVdhGnvFlK1jMpHkTkAAuQFne7xmSDOQpzGIaBL0FpP++78ZIJq0R+0Rc6VJOf3t9heMs4IkXyXM2faQtIVCs7h9PsDqY7Yb2v9CQTh2UMNwZktuwNBqMQ7d2ZqNxmZVQzUqQJxCt/Pu1OBDlHk2/CKDkgo+mAx0GpEI2VcpRvkP8AGwR/GBAmj2jKb83a2OLRELPzNV6koB4krRf3GWc9BOmlgi+3l0R9mjbGn3lrEyT2CvPV/5QIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://www.google.com/*",
+    "https://mail.google.com/*",
+    "https://github.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "Connect or disconnect MAYA"
+  }
+}

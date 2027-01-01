@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-label="MAYA · Voice-first Windows companion">
+<defs>
+<radialGradient id="bg" cx=".74" cy=".5" r=".76"><stop stop-color="#51268d"/><stop offset=".46" stop-color="#24123f"/><stop offset="1" stop-color="#0b0818"/></radialGradient>
+<linearGradient id="iris"><stop stop-color="#9668ff"/><stop offset=".48" stop-color="#f1d6ff"/><stop offset="1" stop-color="#8776ff"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d8c6ff" opacity=".15"/></pattern>
+</defs>
+<rect width="1200" height="370" rx="22" fill="url(#bg)"/><rect width="1200" height="370" rx="22" fill="url(#dots)"/>
+<g fill="none"><ellipse cx="890" cy="185" rx="132" ry="74" transform="rotate(-83 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="134" ry="74.5" transform="rotate(-80 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="136" ry="75" transform="rotate(-77 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="138" ry="75.5" transform="rotate(-74 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="140" ry="76" transform="rotate(-71 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="142" ry="76.5" transform="rotate(-68 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="144" ry="77" transform="rotate(-65 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="146" ry="77.5" transform="rotate(-62 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="148" ry="78" transform="rotate(-59 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="150" ry="78.5" transform="rotate(-56 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="152" ry="79" transform="rotate(-53 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="154" ry="79.5" transform="rotate(-50 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="156" ry="80" transform="rotate(-47 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="158" ry="80.5" transform="rotate(-44 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="160" ry="81" transform="rotate(-41 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="162" ry="81.5" transform="rotate(-38 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="164" ry="82" transform="rotate(-35 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="166" ry="82.5" transform="rotate(-32 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="168" ry="83" transform="rotate(-29 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="170" ry="83.5" transform="rotate(-26 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="172" ry="84" transform="rotate(-23 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="174" ry="84.5" transform="rotate(-20 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="176" ry="85" transform="rotate(-17 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="178" ry="85.5" transform="rotate(-14 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="180" ry="86" transform="rotate(-11 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="182" ry="86.5" transform="rotate(-8 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="184" ry="87" transform="rotate(-5 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="186" ry="87.5" transform="rotate(-2 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="188" ry="88" transform="rotate(1 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="190" ry="88.5" transform="rotate(4 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="192" ry="89" transform="rotate(7 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="194" ry="89.5" transform="rotate(10 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="196" ry="90" transform="rotate(13 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="198" ry="90.5" transform="rotate(16 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="200" ry="91" transform="rotate(19 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="202" ry="91.5" transform="rotate(22 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="204" ry="92" transform="rotate(25 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="206" ry="92.5" transform="rotate(28 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="208" ry="93" transform="rotate(31 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="210" ry="93.5" transform="rotate(34 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="212" ry="94" transform="rotate(37 890 185)" stroke="url(#iris)" opacity=".6"/>
+<ellipse cx="890" cy="185" rx="214" ry="94.5" transform="rotate(40 890 185)" stroke="url(#iris)" opacity=".6"/><path d="M776 183v4" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M782 183v4" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M788 183v4" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M794 183v4" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M800 181.5v7" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M806 181.5v7" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M812 182v6" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M818 178.5v13" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M824 178v14" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M830 181v8" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M836 175v20" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M842 170v30" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M848 178v14" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M854 173v24" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M860 161v48" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M866 171v28" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M872 174v22" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M878 156v58" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M884 163v44" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M890 175.5v19" stroke="#cdb7ff" stroke-width="3" stroke-linecap="round"/><path d="M896 159.5v51" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M902 158.5v53" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M908 175.5v19" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M914 168v34" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M920 161.5v47" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M926 175.5v19" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M932 176.5v17" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M938 169.5v31" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M944 176.5v17" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M950 180.5v9" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M956 177v16" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M962 179v12" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M968 182.5v5" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M974 181.5v7" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M980 181.5v7" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M986 183v4" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M992 183v4" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M998 183v4" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/><path d="M1004 183.5v3" stroke="#8ff4ef" stroke-width="3" stroke-linecap="round"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><circle cx="77" cy="75" r="5" fill="#8ff4ef"/>
+<text x="96" y="81" font-size="17" fill="#d4baff" letter-spacing="4">WINDOWS   /   OPEN SOURCE</text>
+<text x="64" y="218" font-size="133" font-weight="700" letter-spacing="19" fill="#f6f1ff">MAYA</text>
+<text x="74" y="280" font-size="29" fill="#dfcffb">A voice companion for your desktop</text>
+<text x="75" y="321" font-size="16" letter-spacing="2" fill="#b497ee">ENGLISH    ·    TELUGU    ·    TENGLISH</text></g></svg>

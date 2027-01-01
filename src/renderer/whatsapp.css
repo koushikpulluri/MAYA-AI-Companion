@@ -1,0 +1,23 @@
+.launch button{justify-content:space-between;width:100%;padding:0;text-align:left}
+.launch span{background:#8176b333;border-radius:20px;padding:6px 14px}
+.launch button[aria-checked=true] span{color:white;background:#6340bd}
+.wa{overflow-wrap:anywhere}
+.wa label{display:flex;align-items:flex-start;gap:12px;line-height:1.45;font-size:14px}
+.wa input[type=checkbox]{accent-color:#8559e0;flex:none;width:17px;height:17px}
+.wa input:not([type]),.wa textarea{width:100%;font:inherit;color:inherit;background:#8678c216;border:1px solid var(--line);padding:10px;border-radius:10px;resize:vertical;margin-bottom:10px;user-select:text}
+.wa article{border-top:1px solid var(--line);padding-top:12px;user-select:text}
+.wa section>button{margin-top:12px}
+.wa button:not(.primary){background:#897ad221}
+.wa summary{cursor:pointer}
+@media(max-width:1170px){header nav span{display:none}}
+@media(max-width:720px){header .brand{font-size:0;gap:0}header nav{gap:0}header nav button{padding:7px}}
+
+.wa select,.wa input[type=number],.wa input[type=datetime-local]{display:block;width:100%;max-width:100%;box-sizing:border-box;border-radius:10px;padding:10px;background:var(--panel);color:inherit;border:1px solid currentColor}
+.wa .planActions button[aria-pressed=true]{background:#6537b7;color:white}
+.wa article p{white-space:pre-wrap;overflow-wrap:anywhere}
+.waRunning{position:fixed;top:70px;left:14px;z-index:8;padding:9px 14px;border-radius:18px;background:#842345;color:white}
+
+.wa .replyStyles{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.wa .replyStyles strong{width:100%;margin-bottom:4px}
+.wa .replyStyles button{padding:8px 11px;color:inherit;border-radius:12px}
+.wa .replyStyles button[aria-pressed=true]{background:#6336af;color:white}

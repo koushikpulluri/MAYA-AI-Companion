@@ -1,0 +1,25 @@
+node_modules/
+dist/
+release/
+.env*
+*.log
+*.db*
+*.sqlite*
+*.vrm
+credentials/
+*.pem
+*.key
+*.pfx
+*.tsbuildinfo
+
+# Local runtime data
+*.bin
+*.bin.tmp
+*.bin.*
+chrome-link/
+Partitions/
+*.dmp
+
+.test-output/
+
+/release/

@@ -1,0 +1,50 @@
+.screenPanel section,.screenPanel label{display:grid;gap:12px}
+.screenPanel textarea{height:78px;min-height:60px}
+.screenPanel button:focus-visible{outline:2px solid #a58aff}
+.screenPanel section h3{font-size:16px}
+.screenPanel h3,.screenPanel p{margin:0;overflow-wrap:anywhere}
+.screenPanel label:has(input){display:flex;align-items:center;gap:8px}
+.screenPanel input{accent-color:#9060ef}
+.screenPanel select,.screenPanel textarea{width:100%;min-width:0;background:transparent;border:1px solid var(--line);padding:10px;border-radius:10px}
+.screenPanel section,.screenPanel label{grid-template-columns:minmax(0,1fr)}
+.shareChoices,.shareActions,.sharingBar{display:flex;align-items:stretch;gap:6px}
+.shareChoices button,.findSource,.shareActions button{border:1px solid var(--line);font-size:13px;flex:1}
+.shareChoices button[aria-pressed=true]{background:#6742a72e;border-color:#a67bf7;box-shadow:inset 0 0 0 1px #a67bf74a}
+.screenPanel .primary{background:#7042c8;color:white;padding:12px}
+.screenPanel .primary:disabled{opacity:.55}
+.screenPanel canvas{display:block;width:100%;height:auto;outline:1px solid var(--line);border-radius:6px}
+.screenPanel .crop{cursor:crosshair;touch-action:none}
+.screenPanel>p{margin-bottom:10px}
+.sharingBar{position:absolute;top:55px;left:16px;background:#221936f7;color:white;align-items:center;border-radius:14px;padding:6px 8px;box-shadow:0 4px 14px #0004;z-index:4;font-size:13px}
+.sharingBar strong{margin:0 6px;color:#8bf6dc}
+.shareActions button{white-space:nowrap}
+.endShare{background:#a72046;color:white}
+.endShare:enabled:hover{background:#bc2654}
+@media(prefers-color-scheme:light){.screenPanel select option{background:white;color:#271840}}
+@media(prefers-color-scheme:dark){.screenPanel select option{background:#211835;color:white}}
+dialog.picker[open]{inset:44px 0 0;margin:auto;width:min(640px,96vw);height:min(590px,calc(100dvh - 58px));border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 90px #0006;animation:none}
+.picker .heading{padding:12px 20px 2px}
+.picker h2{font-size:19px}
+.sharingHelp{margin:4px 20px 8px;font-size:13px}
+.sourceTabs,.options{display:flex;margin:0 16px;gap:4px}
+.sourceTabs button{flex:1;border-radius:0;border-bottom:2px solid transparent}
+.sourceTabs button[aria-pressed=true]{border-color:#b497ff;font-weight:600}
+.sourceGrid{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-content:start;margin:0 16px 8px;background:#8882ac17;border-radius:8px;padding:12px}
+.sourceGrid button{flex-direction:column;min-width:0;border:2px solid transparent;padding:6px}
+.sourceGrid button[aria-pressed=true]{border-color:#ab88ff;background:#976fff24}
+.sourceGrid img,.sourceGrid small{width:100%;aspect-ratio:16/9;object-fit:contain;background:#070611;border-radius:5px}
+.sourceGrid span{width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;text-align:center}
+.options{align-items:center;gap:12px;font-size:13px;flex-wrap:wrap}
+.options select{width:auto;margin:0;padding:6px}
+.picker footer{justify-content:flex-end;padding:10px 16px}
+.picker footer button:first-child{margin-right:auto}
+.picker footer .primary{background:#7141ce;color:white;padding-inline:24px}
+.picker footer .primary:disabled{opacity:.42}
+@media(max-height:520px){.sourceGrid img,.sourceGrid small{height:74px}.sourceGrid{padding:4px}.picker footer{padding:4px 12px}.sharingHelp{margin:2px 16px}}
+.picker .options{margin-block:3px;gap:6px 10px}
+.picker .options label{display:flex;align-items:center}
+.picker .sourceGrid p{grid-column:1/-1;padding:8px}
+.sharingBar{max-width:calc(100vw - 32px);flex-wrap:wrap}
+@media(max-height:560px){.picker .options select{padding:3px}.picker .sourceGrid{min-height:104px}.picker[open]{overflow:auto}.picker .sourceTabs button{padding:5px}}
+
+.quickScreen{padding:0 24px 22px;overflow:auto;line-height:1.5}.quickScreen footer{display:flex;gap:12px;justify-content:flex-end}.quickScreen button{padding:10px 15px;border:1px solid #9982cc77;border-radius:14px}.quickScreen button:hover{background:#9260dd36}.quickScreen .sourceGrid{max-height:32vh;overflow:auto}

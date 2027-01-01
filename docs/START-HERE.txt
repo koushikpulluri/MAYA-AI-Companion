@@ -1,0 +1,9 @@
+MAYA 8.7.1 | Windows source beta
+
+Only install a build from a source you trust. Local packages are unsigned.
+Start offline to explore the tour. Use your own API key for online replies.
+Talk starts a conversation. Mute mic pauses input. End stops the session.
+Settings > General replays the tour and resets the message bar.
+Use harmless sample data when testing screen sharing or automation.
+Local profile data survives uninstall. Review Settings > System first.
+Read README.md, PRIVACY.md and docs/TESTING.md in the source repository.

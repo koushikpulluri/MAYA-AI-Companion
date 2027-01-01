@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'"><title>MAYA alert</title><link rel="stylesheet" href="alert.css"></head>
+<body><main><img src="avatar1.png" alt=""><section><small>MAYA</small><strong id="heading">Reminder</strong><p id="text" dir="auto"></p></section>
+<button aria-label="Hide alert" data-op="hide">×</button></main>
+<footer id="actions"><button id="review" data-op="open">Planner</button><button data-op="snooze">Snooze…</button><button data-op="dismiss">Dismiss</button></footer><form id="choices" hidden>
+<button type="button" id="back" aria-label="Back">←</button>
+<input id="amount" aria-label="Snooze duration" type="number" min="1" max="1440" step="1" required value="5">
+<select id="unit" aria-label="Time unit"><option value="1">Seconds</option><option value="60" selected>Minutes</option></select>
+<button type="submit">Snooze</button>
+</form></body></html>

@@ -1,0 +1,40 @@
+.planner{overflow:auto;flex:1;min-width:0;min-height:0;padding:6px clamp(12px,4vw,22px) 22px;line-height:1.5;scrollbar-width:thin;scrollbar-color:#9484bd77 transparent;container-type:inline-size}
+.planClock{display:block;margin:0 0 14px}.daySummary{display:grid;gap:4px;margin-bottom:16px}
+.planActions{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.planTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 18px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.planner .planTabs button{padding:8px 2px;min-width:0;min-height:36px;overflow-wrap:anywhere}
+@container (max-width:350px){.planTabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.planner button{padding:7px 10px;font-size:13px;background:#9685cc13}
+.planTabs button[aria-pressed=true],.planner button.primary{background:#7042c7;color:white}
+.planner :is(input,textarea,select){min-width:0;width:100%;font:inherit;color:inherit;border:1px solid var(--line);background:#9685cc10;border-radius:11px;padding:10px;user-select:text}
+.planner input[type=search],.planner .planActions label{flex:1}
+.planner textarea{resize:vertical}
+.planner form,.planner label,.planner .study article{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.planner label{margin:0}
+.planner :is(form,article,label,.planActions,.planActions>*,.study){min-width:0;max-width:100%}
+.planner :is(input,textarea,select){max-width:100%}
+.planner .planActions label{flex:1 1 135px;min-width:0}
+.planner .planActions input[type=search]{flex:1 1 145px}
+.planner .study article label{margin-block:4px}
+.planner form{gap:16px}
+.planner article,.planner form{padding:16px;margin:12px 0;border:1px solid var(--line);border-radius:16px;background:#9780c20d}
+.planner article.dueNow{border-color:#db9e4a;background:#db9e4a12}
+.planner small{display:block;white-space:normal;overflow-wrap:anywhere;max-width:100%;color:var(--soft);background:none;padding:0;border-radius:0}
+.planner .study strong{overflow-wrap:anywhere}
+.planner article p{white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;margin:6px 0 14px}
+.planner [role=alert]{border-left:3px solid #e59278;padding-left:10px}
+.floatAlarm{position:absolute;top:48px;z-index:20;background:#6741bd;border-radius:16px;color:white;-webkit-app-region:no-drag}
+.planAlert{position:fixed;top:52px;left:50%;transform:translateX(-50%);z-index:10;background:#6440af;color:white;box-shadow:0 5px 20px #0003}
+.captionBox:is(.floatText,.subtitles){pointer-events:auto;overflow:hidden;max-height:none;line-height:1.4;padding:10px 24px 12px 12px;overflow-wrap:anywhere;-webkit-app-region:no-drag}
+.captionBox>div{max-height:29vh;overflow:auto;scrollbar-width:thin}
+.floatText.captionBox>div{max-height:25vh}
+.captionBox button{position:absolute;right:0;bottom:0;cursor:nwse-resize;touch-action:none;padding:4px;width:26px;height:26px;color:#c4a9ff;border-radius:7px}
+.captionBox button svg{width:16px;height:16px}
+@media(max-width:1020px){header nav span{display:none}}
+@media(max-width:610px){header nav button{padding:7px}header .brand{gap:0;font-size:0}}
+.study article{display:grid;gap:10px;overflow-wrap:anywhere}
+.study article p{margin:0}
+
+.study small{line-height:1.5;opacity:.86}
+.study select{max-width:100%}
+.study label,.study form{min-width:0}
