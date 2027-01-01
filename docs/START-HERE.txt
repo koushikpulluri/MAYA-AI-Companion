@@ -1,4 +1,4 @@
-MAYA 8.7.1 | Windows source beta
+MAYA 1.0.0 | Windows x64
 
 Only install a build from a source you trust. Local packages are unsigned.
 Start offline to explore the tour. Use your own API key for online replies.

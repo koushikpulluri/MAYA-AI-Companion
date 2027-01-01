@@ -8,7 +8,7 @@ using System.Security.Cryptography;
 using System.Windows.Forms;
 using Microsoft.Win32;
 [assembly:AssemblyProduct("MAYA")]
-[assembly:AssemblyVersion("8.7.1.0")]
+[assembly:AssemblyVersion("1.0.0.0")]
 class Setup {
  const string key=@"Software\Microsoft\Windows\CurrentVersion\Uninstall\MAYA.Desktop";
  static readonly string root=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Programs","MAYA");
@@ -90,7 +90,7 @@ class Setup {
  }
  static void Install(bool verify){
   if(!verify){
-   if(MessageBox.Show("Install MAYA 8.7.1 Beta for this user?\n\n"+root+"\n\nCreates desktop and Start menu shortcuts. Existing personal data stays on this PC.","MAYA",MessageBoxButtons.YesNo)!=DialogResult.Yes)return;
+   if(MessageBox.Show("Install MAYA 1.0.0 for this user?\n\n"+root+"\n\nCreates desktop and Start menu shortcuts. Existing personal data stays on this PC.","MAYA",MessageBoxButtons.YesNo)!=DialogResult.Yes)return;
    CheckClosed();
    if(Directory.Exists(root))throw new IOException("Uninstall the previous copy first. If this folder contains other files, move them before installing.");
   }
@@ -103,7 +103,7 @@ class Setup {
    Directory.Move(dir,root);
    try{
     using(var k=Registry.CurrentUser.CreateSubKey(key)){
-     k.SetValue("DisplayName","MAYA");k.SetValue("DisplayVersion","8.7.1 Beta");
+     k.SetValue("DisplayName","MAYA");k.SetValue("DisplayVersion","1.0.0");
      k.SetValue("InstallLocation",root);k.SetValue("DisplayIcon",Path.Combine(root,@"resources\app\dist\avatar1.ico"));
      k.SetValue("UninstallString","\""+remove+"\"");
     }

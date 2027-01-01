@@ -1,5 +1,12 @@
 # Changes
 
+## 1.0.0 | Windows x64 release
+
+- Restored the original five animations as silent WebM clips. New profiles start with the orange-sweater avatar. Existing avatar selections and favourites take priority.
+- Replaced the README gallery with an original application screenshot.
+- Fixed the dependency lock for clean installs and added native Windows checks to CI.
+- Tested compact Settings separately from maximize and restore transitions.
+
 ## 8.7.1 beta · Public source edition
 
 - Restored separate Talk and End labels and an explicit microphone mute control.

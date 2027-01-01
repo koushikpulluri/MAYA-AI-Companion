@@ -124,13 +124,13 @@ test('first launch creates a restricted popup, then offline choice suppresses it
   const handle=handlers.get('maya:profiles');
   assert.throws(()=>handle(event,{op:'delete'}),/Invalid setup/);
   assert.throws(()=>handle({...event,senderFrame:{}},{op:'list'}),/Invalid setup/);
-  const intro={avatar:'video2',voice:'Zephyr',name:'',natural:false};
+  const intro={avatar:'video',voice:'Zephyr',name:'',natural:false};
   assert.throws(()=>handle(sender(),{op:'offline',intro}),/Invalid setup/);
   assert.throws(()=>handle(event,{op:'offline',intro:{...intro,voice:'missing'}}),/Invalid setup/);
   assert.equal((await handle(event,{op:'add',intro,name:'Test',key:'invalid'})).error!==undefined,true);
-  assert.equal((await bridge.avatar()).kind,'video');
-  assert.equal((await handle(event,{op:'offline',intro})).first,false);
   assert.equal((await bridge.avatar()).kind,'video2');
+  assert.equal((await handle(event,{op:'offline',intro})).first,false);
+  assert.equal((await bridge.avatar()).kind,'video');
   assert.equal((await bridge.preferences()).saved.voice,'Zephyr');
   popup.emit('closed');
   assert.ok(win.webContents.reloaded);
@@ -141,7 +141,7 @@ test('first launch creates a restricted popup, then offline choice suppresses it
   await require('../dist/desktop/window.cjs').openWindow();
   assert.equal(popup,undefined);
   assert.ok(win.shown);
-  assert.equal((await bridge.avatar()).kind,'video2');
+  assert.equal((await bridge.avatar()).kind,'video');
   await bridge.avatar({kind:'video'});
   await bridge.preferences({voice:'Default',style:'Natural',personality:'Original'});
 });
@@ -327,6 +327,7 @@ test('avatar defaults, restricted IPC and local selection across loads',async()=
   assert.throws(()=>handlers.get('maya:avatar')({...sender(),sender:{}},{kind:'mini'}),/Untrusted/);
   assert.equal((await bridge.avatar()).kind,'video');
   const {avatarStore}=require('../dist/desktop/avatar.cjs');
+  assert.equal(avatarStore(require('node:path').join(profile,'fresh'))().kind,'video2');
   for(const kind of ['video2','video']){
     await bridge.avatar({kind});
     assert.deepEqual(avatarStore(profile)(),{kind});

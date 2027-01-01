@@ -66,7 +66,7 @@ const groups = {
     ['Privacy & security','Session controls','Share only content you want the online service to see. Stop sharing ends visual input. Stop ends both Talk and sharing. Camera always stops when minimized.'],
   ],
   Automation: [],
-  About: [['About MAYA','8.7.1','Windows desktop beta - 0.8.7-beta.2']]
+  About: [['About MAYA','1.0.0','Windows release - 1.0.0']]
 } as const;
 type Group = keyof typeof groups;
 const names = Object.keys(groups) as Group[];

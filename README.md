@@ -3,10 +3,12 @@
 <div align="center">
 
 ![Windows x64](https://img.shields.io/badge/Windows-x64-6841bb?style=flat-square)
-![Beta](https://img.shields.io/badge/Beta-8.7.1-8957dd?style=flat-square)
+![v1.0.0](https://img.shields.io/badge/Release-1.0.0-8957dd?style=flat-square)
 ![Electron](https://img.shields.io/badge/Electron-41-31264d?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-463779?style=flat-square)
 [![MIT](https://img.shields.io/badge/License-MIT-35645f?style=flat-square)](LICENSE)
+
+[**Download for Windows x64**](https://github.com/koushikpulluri/MAYA-AI-Companion/releases/download/v1.0.0/MAYA-Setup-1.0.0-x64.exe) · [Release notes and checksum](https://github.com/koushikpulluri/MAYA-AI-Companion/releases/tag/v1.0.0)
 
 [Get started](#get-started) · [Features](#features) · [Architecture](#architecture) · [Project history](#project-history) · [Contribute](CONTRIBUTING.md)
 
@@ -22,7 +24,7 @@ The project began with a practical question. Could a voice assistant remember a 
 
 ![MAYA on Windows with the Talk button and movable text input](docs/images/maya-desktop.webp)
 
-> **Windows beta** · This screenshot shows the original MAYA desktop. The public source build uses different demo avatars. Check [GitHub Releases](https://github.com/koushikpulluri/MAYA-AI-Companion/releases) for published installers.
+> **Windows release** · This screenshot shows the original MAYA desktop. New installations start with Avatar 2. Existing selections are preserved. Check [GitHub Releases](https://github.com/koushikpulluri/MAYA-AI-Companion/releases) for published installers.
 
 ## Get started
 
@@ -91,12 +93,12 @@ The renderer owns the conversation controls, animation and media pipeline. The p
 
 ## Testing and release status
 
-| Check | Latest local evidence |
+| Check | Verification |
 | --- | --- |
 | Build and core suite | 213 of 213 tests passed |
 | App output | File allowlist and text privacy checks passed |
-| Native encryption and window suites | Both exited with code 2147483651 in the build environment |
-| Live accounts, installation and upgrades | Require Windows acceptance testing |
+| Native encryption and window suites | Required on the Windows CI runner before publication |
+| Windows acceptance | Installation, first launch, avatar switching, voice, restart and uninstall passed on the release candidate. Upgrades remain unverified. |
 
 ```bat
 npm.cmd run verify:core
@@ -105,7 +107,7 @@ npm.cmd run test:encryption
 npm.cmd run test:window
 ```
 
-See [the test guide](docs/TESTING.md) for browser simulations and manual checks. Treat this as a source beta. No production installer is endorsed here.
+See [the test guide](docs/TESTING.md) for browser simulations and manual checks. The installer is unsigned. Compare its SHA-256 with the checksum on the release page.
 
 ## Project history
 

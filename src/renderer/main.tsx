@@ -27,7 +27,7 @@ type Panel = 'WhatsApp' | 'Planner' | 'Memories' | 'Share Screen' | 'Settings';
 function Setup(){
   const account=useProfiles();
   const [next,advance]=useState(false);
-  const [intro,update]=useState({name:'',avatar:'video',voice:'Default',natural:false});
+  const [intro,update]=useState({name:'',avatar:'video2',voice:'Default',natural:false});
   useEffect(()=>{
     document.title='Set up MAYA';
     if(account.state && !account.state.first && !account.error){
@@ -247,7 +247,7 @@ function Desktop() {
       {panel==='Planner'&&<Planner agenda={agenda} ask={talk.message}/>}
       {panel==='Memories' && <Memories revision={revision}/>}
       {panel==='Share Screen' && share.panel}
-      {panel!=='Share Screen'&&<footer>{share.active?<button className="endShare" onClick={()=>share.stop()}>Stop sharing</button>:talk.busy?('Talk · '+talk.phase+' · '+mic):preview?'Voice preview':playing?(mic==='Mic off'?'Speaker test':mic+' + speaker test'):mic==='Mic off'?'MAYA 8.7.1 Beta':mic}<button onClick={stop}><Icon name="stop"/>Stop</button></footer>}
+      {panel!=='Share Screen'&&<footer>{share.active?<button className="endShare" onClick={()=>share.stop()}>Stop sharing</button>:talk.busy?('Talk · '+talk.phase+' · '+mic):preview?'Voice preview':playing?(mic==='Mic off'?'Speaker test':mic+' + speaker test'):mic==='Mic off'?'MAYA 1.0.0':mic}<button onClick={stop}><Icon name="stop"/>Stop</button></footer>}
     </dialog>{tour&&<Tour finish={finishTour}/>}<TaskReview interactive={talk.busy||panel==='Settings'}/>
   </div>;
 }

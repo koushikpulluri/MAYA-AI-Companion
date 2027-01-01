@@ -25,10 +25,10 @@ try{
 
 
  const ready=async n=>p.waitForSelector('.clip[data-avatar="'+n+'"][data-ready="true"]',{timeout:12000});
- await ready(1);await click('Settings');await click('Character');
+ await ready(2);await click('Settings');await click('Character');
  assert.equal(await p.locator('.avatarChoice [role=group] button').count(),2);
  assert.equal(await p.locator('dialog canvas,#import,#mini').count(),0);
- await click('Avatar 2');await ready(2);await click('Close panel');await p.waitForTimeout(600);
+ await click('Avatar 1');await ready(1);await click('Avatar 2');await ready(2);await click('Close panel');await p.waitForTimeout(600);
  await p.evaluate(()=>{
    window.contexts=[];window.AudioContext=class extends AudioContext{constructor(opts){super(opts);contexts.push(this);this.peak=0}
    createBufferSource(){

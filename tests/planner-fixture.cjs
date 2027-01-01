@@ -46,7 +46,7 @@ try{
 
  if(process.argv.includes('--screenshots')){
    await p.emulateMedia({colorScheme:'dark'});
-   await p.setViewportSize({width:1240,height:760});await ready(1);
+   await p.setViewportSize({width:1240,height:760});await ready(2);
    const shot=async name=>p.screenshot({path:'docs/images/'+name+'.jpg',quality:91,animations:'disabled'});
    await shot('companion');
    await click('Planner');await click('+ New task');
@@ -56,7 +56,7 @@ try{
    return;
  }
  if(benchmark){
-  await ready(1);
+  await ready(2);
   const startup=Date.now()-start;
   const metrics=await p.evaluate(async()=>{
     const video=Array.from(performance.getEntriesByType('resource')).filter(x=>x.name.endsWith('.webm')).map(x=>x.name.split('/').pop());
@@ -80,7 +80,7 @@ try{
   await p.waitForFunction(()=>document.querySelector('.clip').width===720);
   console.log('Restored full canvas resolution');
   await click('Settings');await click('Character');
-  for(const n of [2,1,2,1,2,1]){
+  for(const n of [1,2,1,2,1,2]){
     await click('Avatar '+n);await ready(n);
     assert.equal(await p.locator('.clip').count(),1);
   }
@@ -271,6 +271,8 @@ try{
  });
  await setup.goto('http://127.0.0.1:'+server.address().port+'/index.html#setup');
  await setup.locator('.intro input[maxlength]').fill('Mira');
+ assert.equal(await setup.getByText('Avatar 2').getAttribute('aria-pressed'),'true');
+ await setup.getByText('Avatar 1').click();
  await setup.getByText('Avatar 2').click();
  await setup.locator('.intro select').selectOption('Zephyr');
  await setup.locator('#setup-next').click();

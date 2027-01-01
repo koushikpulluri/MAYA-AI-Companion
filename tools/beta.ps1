@@ -2,12 +2,12 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $root = Split-Path -Parent $PSScriptRoot
 $release = Join-Path $root 'release'
-$exe = Join-Path $release 'MAYA-Setup-8.7.1-Beta-x64.exe'
+$exe = Join-Path $release 'MAYA-Setup-1.0.0-x64.exe'
 $guide = Join-Path $root 'docs\START-HERE.txt'
 $hash = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash
 $sum = Join-Path $release 'SHA256.txt'
 Set-Content -LiteralPath $sum -Value "$hash  $(Split-Path -Leaf $exe)" -Encoding ASCII
-$zip = Join-Path $release 'MAYA-8.7.1-Beta-x64.zip'
+$zip = Join-Path $release 'MAYA-1.0.0-x64.zip'
 $pending = Join-Path $release ([guid]::NewGuid().ToString()+'.zip')
 $files = @($exe,$guide,$sum)
 $archive = [IO.Compression.ZipFile]::Open($pending,'Create')

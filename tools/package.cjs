@@ -3,12 +3,12 @@ const fs=require('node:fs'),path=require('node:path'),os=require('node:os'),cryp
 const run=(file,args,opts={})=>require('node:child_process').execFileSync(file,args,{stdio:'inherit',windowsHide:true,...opts});
 process.chdir(path.resolve(__dirname,'..'));
 const pkg=require('../package.json');
-if(process.platform!=='win32'||process.arch!=='x64'||pkg.version!=='0.8.7-beta.2')throw Error('Expected Windows x64 and MAYA 8.7.1 beta');
+if(process.platform!=='win32'||process.arch!=='x64'||pkg.version!=='1.0.0')throw Error('Expected Windows x64 and MAYA 1.0.0');
 run(process.execPath,['tools/privacy-audit.cjs']);
 const runtime='node_modules/electron/dist/';
 if(fs.readFileSync(runtime+'version','utf8').trim().replace(/^v/,'')!==pkg.devDependencies.electron)throw Error('Electron version mismatch');
 const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'maya-pack-')),stage=path.join(tmp,'payload'),app='resources/app/';
-const file=path.resolve('release/MAYA-Setup-8.7.1-Beta-x64.exe');
+const file=path.resolve('release/MAYA-Setup-1.0.0-x64.exe');
 const compiler=path.join(process.env.SystemRoot,'Microsoft.NET/Framework64/v4.0.30319/csc.exe');
 const zip=path.join(tmp,'app.zip'),manifest=path.join(tmp,'files.txt');
 function copy(source,target){

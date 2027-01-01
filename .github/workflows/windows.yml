@@ -19,3 +19,33 @@ jobs:
       - run: npm run audit:privacy
       - name: Check native encryption and window lifecycle
         run: node --test --test-concurrency=1 tests/encryption.test.mjs tests/window.test.mjs
+  release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Publish MAYA v1.0.0 for Windows x64'
+    needs: core
+    runs-on: windows-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run package:win
+      - name: Verify ZIP and calculate SHA-256
+        shell: powershell
+        run: |
+          ./tools/beta.ps1
+          $zip = Get-Item release/MAYA-1.0.0-x64.zip
+          Add-Content release/SHA256.txt "$((Get-FileHash $zip.FullName).Hash)  $($zip.Name)" -Encoding ASCII
+      - name: Publish verified installer and archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0 release/MAYA-Setup-1.0.0-x64.exe release/MAYA-1.0.0-x64.zip release/SHA256.txt --target "$env:GITHUB_SHA" --title "MAYA v1.0.0 for Windows x64" --notes-file docs/RELEASE-1.0.md --latest
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          gh release view v1.0.0 --json url,isDraft,assets

@@ -9,7 +9,7 @@ export function avatarStore(folder:string){
     if(v===undefined){
       try{
         if(statSync(path).size<=8&&readFileSync(path,'utf8').trim()==='video2')return {kind:'video2'};
-      }catch(e){if((e as NodeJS.ErrnoException).code!=='ENOENT')throw Error('Cannot read avatar choice')}
+      }catch(e){if((e as NodeJS.ErrnoException).code==='ENOENT')return {kind:'video2'};throw Error('Cannot read avatar choice')}
       return {kind:'video'};
     }
     if(!v||!['video','video2'].includes(v.kind)||Object.keys(v).length!==1)throw Error('Invalid avatar choice');
