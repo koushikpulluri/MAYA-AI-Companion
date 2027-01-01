@@ -85,12 +85,9 @@ async function run(win) {
   await until(()=>js('document.querySelector("#check + output")?.textContent.includes("Check passed")'),'IPC check');
   await click('[aria-label="Close panel"]');
   await until(()=>js('!document.querySelector("dialog").open'),'close');
-  win.maximize();
-  await until(()=>win.isMaximized(),'maximize');
-  win.unmaximize();
-  await until(()=>!win.isMaximized(),'restore size');
+  // Exercise compact layout before the asynchronous native maximize/restore animation.
   win.setSize(540,430);
-  await wait(300);
+  await until(()=>js('innerWidth <= 720'), 'compact viewport');
   await click('[aria-label="Settings"]');
   await until(()=>js('document.querySelector("dialog > select")?.offsetWidth > 0'),'compact selector');
   await js('const s=document.querySelector("dialog > select");s.value="Voice";s.dispatchEvent(new Event("change",{bubbles:true}))');
@@ -105,6 +102,10 @@ async function run(win) {
   assert.ok(await js('document.querySelector(".scroll").scrollWidth <= document.querySelector(".scroll").clientWidth'));
   await click('[aria-label="Close panel"]');
   assert.equal(await js('document.documentElement.scrollWidth <= innerWidth && document.documentElement.scrollHeight <= innerHeight'),true);
+  win.maximize();
+  await until(()=>win.isMaximized(),'maximize');
+  win.unmaximize();
+  await until(()=>!win.isMaximized(),'restore size');
   // No microphone or Gemini needed to check the minimized session indicator.
   assert.equal(await js('window.maya.background("local")'),true);
   win.minimize();
