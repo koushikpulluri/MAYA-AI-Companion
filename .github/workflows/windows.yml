@@ -17,3 +17,5 @@ jobs:
       - run: npm ci
       - run: npm run verify:core
       - run: npm run audit:privacy
+      - name: Check native encryption and window lifecycle
+        run: node --test --test-concurrency=1 tests/encryption.test.mjs tests/window.test.mjs

@@ -20,9 +20,9 @@ MAYA is a Windows desktop companion for people who want to keep working while th
 
 The project began with a practical question. Could a voice assistant remember a preference between sessions, help explain an error on screen and keep a timer running while its main window is minimized? MAYA brings those workflows together in an Electron app.
 
-![MAYA in dark mode with its animated companion, Talk button and movable message bar](docs/images/companion.jpg)
+![MAYA on Windows with the Talk button and movable text input](docs/images/maya-desktop.webp)
 
-> **Windows beta** · This repository contains the application source and two original robot mascots. Earlier personal avatar videos and private profiles are excluded. The screenshots use the real renderer with simulated desktop services and sample data. Native Windows verification is still open.
+> **Windows beta** · This screenshot shows the original MAYA desktop. The public source build uses different demo avatars. Check [GitHub Releases](https://github.com/koushikpulluri/MAYA-AI-Companion/releases) for published installers.
 
 ## Get started
 
@@ -56,11 +56,6 @@ The source is free to use under the MIT license. The hosted model requires inter
 | Study | Search Wikipedia and Crossref, organize sources, create study cards and meeting notes | Public searches leave the device |
 | Desktop automation | Open Calculator, highlight a control or draft an email | Experimental. App versions, focus and permissions affect reliability |
 | WhatsApp | Link by QR, review a conversation and prepare a signed draft | Personal login does not enable unattended inbox replies. The Business integration is separate |
-
-<table>
-<tr><td width="50%"><img src="docs/images/tour.jpg" alt="MAYA first-run tour highlighting the message bar"/></td><td width="50%"><img src="docs/images/planner.jpg" alt="Planner with a sample sensor testing task"/></td></tr>
-<tr><td>First-run guidance</td><td>Task planning</td></tr>
-</table>
 
 ### A few things to say
 
